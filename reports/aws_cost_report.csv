@@ -1,0 +1,4 @@
+service,currency,total_cost
+AmazonRDS,USD,170196.67
+AmazonEC2,USD,168774.76
+AmazonS3,USD,168241.02
