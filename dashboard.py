@@ -127,10 +127,8 @@ if anomaly_file.exists():
     anomalies = pd.read_csv(anomaly_file)
 
     st.metric("Anomaly Report Records", len(anomalies))
-
     st.dataframe(anomalies, width="stretch")
-
-       st.download_button(
+    st.download_button(
         "Download Anomaly Report",
         anomalies.to_csv(index=False),
         "aws_anomalies.csv",
