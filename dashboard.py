@@ -130,11 +130,12 @@ if anomaly_file.exists():
 
     st.dataframe(anomalies, width="stretch")
 
-    st.download_button(
+       st.download_button(
         "Download Anomaly Report",
         anomalies.to_csv(index=False),
         "aws_anomalies.csv",
-        "text/csv"
+        "text/csv",
+        key="anomaly_report_download_133"
     )
 else:
     st.warning("Anomaly report not found.")
